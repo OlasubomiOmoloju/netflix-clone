@@ -1,0 +1,41 @@
+/* Dark Netflix-like theme variables and utility tokens */
+:root {
+  /* Colors */
+  --bg: #0b0b0b;
+  --bg-soft: #111318;
+  --surface: rgba(12, 14, 18, 0.86);
+  --surface-strong: rgba(8, 10, 14, 0.95);
+  --text: #e6e6e6;
+  --subtext: #9b9b9b;
+  --muted: #8a8a8a;
+  --accent: #e50914;
+  --accent-soft: rgba(229,9,20,0.14);
+  --border: rgba(255,255,255,0.06);
+
+  /* Spacing */
+  --gap-sm: 8px;
+  --gap-md: 16px;
+  --gap-lg: 24px;
+
+  /* Layout */
+  --container-padding: 6%;
+  --card-radius: 10px;
+
+  /* Elevation */
+  --elevation-1: 0 8px 24px rgba(0,0,0,0.45);
+}
+
+/* Utilities */
+.container {
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px; overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap; border: 0; padding: 0; margin: -1px;
+}
+
+img { display: block; max-width: 100%; }

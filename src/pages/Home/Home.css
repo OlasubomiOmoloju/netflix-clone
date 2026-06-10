@@ -1,0 +1,142 @@
+.hero {
+    position: relative;
+    min-height: 82vh;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.75) 45%, rgba(0,0,0,0.98) 100%);
+    pointer-events: none;
+}
+
+.banner-img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    filter: brightness(0.55);
+    transform: scale(1.02);
+}
+
+.hero-caption {
+  position: absolute;
+  left: 6%;
+  bottom: 8%;
+  width: min(86%, 620px);
+  color: var(--text);
+  animation: fadeInUp 0.9s ease both;
+}
+
+.caption-img {
+    width: min(420px, 100%);
+    max-width: 100%;
+    margin-bottom: 24px;
+}
+
+.hero-caption p {
+    max-width: 700px;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+.hero-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 44px;
+}
+
+.hero-btns .btn {
+  border: 0;
+  outline: 0;
+  padding: 14px 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  background: rgba(255,255,255,0.12);
+  color: var(--text);
+}
+
+.hero-btns .btn:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+.hero-btns .btn.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.hero-btns .btn.dark-btn {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.hero-btns .btn img {
+    width: 22px;
+}
+
+.hero-btns .btn:hover {
+    transform: translateY(-1px) scale(1.02);
+    background: rgba(255,255,255,0.18);
+}
+
+.hero-btns .btn.dark-btn {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.14);
+}
+
+.more-cards {
+    padding: 44px 6% 72px;
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(24px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+    .hero-caption {
+        left: 4%;
+        bottom: 6%;
+    }
+    .hero-btns {
+        margin-bottom: 28px;
+    }
+}
+
+@media (max-width: 800px) {
+    .hero-caption {
+        width: 92%;
+    }
+    .caption-img {
+        width: 48%;
+    }
+    .hero-caption p {
+        font-size: 0.95rem;
+        margin-bottom: 18px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero-caption {
+        left: 4%;
+        bottom: 4%;
+    }
+    .caption-img {
+        display: none;
+    }
+    .hero-btns .btn {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+}
