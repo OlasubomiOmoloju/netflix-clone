@@ -12,12 +12,12 @@ import { toast } from "react-toastify";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAGYt1WV0MhSvNfTYLr0ycRMi0K39pMPVA",
-  authDomain: "netflix-clone-d6e61.firebaseapp.com",
-  projectId: "netflix-clone-d6e61",
-  storageBucket: "netflix-clone-d6e61.firebasestorage.app",
-  messagingSenderId: "296632042043",
-  appId: "1:296632042043:web:ad90ade1066b5be987521e"
+  apiKey: import.meta.env.VITE_API_KEY,
+  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_APP_ID
 };
 
 // Initialize Firebase
